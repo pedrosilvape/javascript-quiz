@@ -4,39 +4,44 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Quiz</title>
+    <link rel="stylesheet" href="src/quiz.css">
 </head>
-<body>
-    <main>
-        <h1>Quiz</h1>
-        <p>Teste seu conhecimento com o nosso quiz!</p>
-        <div>
-            <p>Pontuação: <span id="score">0</span></p>
+<body class="page">
+    <main class="quiz">
+        <header class="quiz__header">
+            <h1 class="quiz__title">Quiz</h1>
+            <p class="quiz__lead">Teste seu conhecimento com o nosso quiz!</p>
+        </header>
+        <div class="quiz__score">
+            <p class="quiz__score-label">Pontuação: <span class="quiz__score-value" id="score">0</span></p>
         </div>
-        <div>
-            <button id="start-quiz">
+        <div class="quiz__stage">
+            <button class="quiz__start" id="start-quiz" type="button">
                 Iniciar Quiz
             </button>
-            <div id="question-1">
-                <p>Questão 1</p>
-                <p>Qual é a capital do Brasil?</p>
-                <button>
-                    <p>São Paulo</p>
-                </button>
-                <button>
-                    <p>Rio de Janeiro</p>
-                </button>
-                <button>
-                    <p>Brasília</p>
-                </button>
-                <button>
-                    <p>Tocantins</p>
-                </button>
-                <button>
-                    <p>Paraná</p>
-                </button>
-                <button>
-                    <p>Santa Catarina</p>
-                </button>
+            <div class="quiz__question quiz__question--hidden" id="question-1">
+                <p class="quiz__index">Questão 1</p>
+                <p class="quiz__prompt">Qual é a capital do Brasil?</p>
+                <div class="quiz__answers">
+                    <button class="quiz__answer" type="button">
+                        <p class="quiz__answer-text">São Paulo</p>
+                    </button>
+                    <button class="quiz__answer" type="button">
+                        <p class="quiz__answer-text">Rio de Janeiro</p>
+                    </button>
+                    <button class="quiz__answer" type="button">
+                        <p class="quiz__answer-text">Brasília</p>
+                    </button>
+                    <button class="quiz__answer" type="button">
+                        <p class="quiz__answer-text">Tocantins</p>
+                    </button>
+                    <button class="quiz__answer" type="button">
+                        <p class="quiz__answer-text">Paraná</p>
+                    </button>
+                    <button class="quiz__answer" type="button">
+                        <p class="quiz__answer-text">Santa Catarina</p>
+                    </button>
+                </div>
             </div>
         </div>
     </main>
